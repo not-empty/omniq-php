@@ -1,0 +1,31 @@
+services:
+  omniq-redis:
+    image: redis:7.4-alpine
+    ports:
+      - "6379:6379"
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+
+  omniq-valkey:
+    image: valkey/valkey:9-alpine
+    ports:
+      - "6380:6379"
+    command: ["valkey-server", "--appendonly", "yes"]
+    volumes:
+      - valkey_data:/data
+
+  omniq-php:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /app
+    volumes:
+      - ./:/app
+    depends_on:
+      - omniq-redis
+    command: ["sh", "-lc", "tail -f /dev/null"]
+
+volumes:
+  redis_data:
+  valkey_data:

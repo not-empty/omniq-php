@@ -1,0 +1,69 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "52d3e0cf0bc2bc3cef10b4ed38a5707b",
+    "packages": [
+        {
+            "name": "not-empty/ulid-php-lib",
+            "version": "7.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/not-empty/ulid-php-lib.git",
+                "reference": "41834bad1d793892a6b3f48dabba2084bab31c65"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/not-empty/ulid-php-lib/zipball/41834bad1d793892a6b3f48dabba2084bab31c65",
+                "reference": "41834bad1d793892a6b3f48dabba2084bab31c65",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3"
+            },
+            "require-dev": {
+                "mockery/mockery": "^1.6",
+                "phpmd/phpmd": "^2.14",
+                "phpunit/phpunit": "^9.6",
+                "squizlabs/php_codesniffer": "^3.7"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Ulid\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-only"
+            ],
+            "authors": [
+                {
+                    "name": "Not Empty Foundation",
+                    "email": "dev@not-empty.com"
+                }
+            ],
+            "description": "PHP Universally Unique Lexicographically Sortable Identifier (ULID)",
+            "support": {
+                "issues": "https://github.com/not-empty/ulid-php-lib/issues",
+                "source": "https://github.com/not-empty/ulid-php-lib/tree/7.0.0"
+            },
+            "time": "2023-11-26T22:18:25+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": true,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.3",
+        "ext-redis": "*",
+        "ext-pcntl": "*"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

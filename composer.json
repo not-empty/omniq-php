@@ -1,0 +1,31 @@
+{
+  "name": "not-empty/omniq",
+  "description": "OmniQ - Redis+Lua queue PHP SDK",
+  "version": "4.0.0",
+  "type": "library",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+    {
+      "name": "Not Empty Foundation",
+      "email": "dev@not-empty.org"
+    }
+  ],
+  "require": {
+    "php": "^8.3",
+    "ext-redis": "*",
+    "ext-pcntl": "*",
+    "not-empty/ulid-php-lib": "^7.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Omniq\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Omniq\\Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
