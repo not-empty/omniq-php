@@ -33,8 +33,8 @@ The consumer path has smoke coverage for:
 
 ## Requirements
 
-- PHP 8.3+
-- `ext-redis`
+- PHP 8.3.37+
+- `ext-redis` 6.3+
 - `ext-pcntl`
 - Redis or Valkey with Lua enabled
 
