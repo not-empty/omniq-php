@@ -1,7 +1,7 @@
 {
   "name": "not-empty/omniq",
   "description": "OmniQ - Redis+Lua queue PHP SDK",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "type": "library",
   "license": "GPL-3.0-or-later",
   "authors": [
@@ -11,8 +11,8 @@
     }
   ],
   "require": {
-    "php": "^8.3",
-    "ext-redis": "*",
+    "php": "^8.3.37",
+    "ext-redis": "^6.3.0",
     "ext-pcntl": "*",
     "not-empty/ulid-php-lib": "^7.0"
   },

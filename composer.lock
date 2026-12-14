@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "52d3e0cf0bc2bc3cef10b4ed38a5707b",
+    "content-hash": "004c3df0c7d1bd8635eff7d06c8c789b",
     "packages": [
         {
             "name": "not-empty/ulid-php-lib",
@@ -60,10 +60,10 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.3",
-        "ext-redis": "*",
+        "php": "^8.3.37",
+        "ext-redis": "^6.3.0",
         "ext-pcntl": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
